@@ -1,0 +1,12 @@
+{
+  "raw_reviews": 5607021,
+  "raw_users": 3256501,
+  "raw_podcasts": 2077665,
+  "raw_categories": 110,
+  "after_deduplication": 5375091,
+  "after_spam_removal": 5333474,
+  "clean_interactions": 249597,
+  "clean_users": 18088,
+  "clean_podcasts": 4954,
+  "sparsity": 0.997215
+}
